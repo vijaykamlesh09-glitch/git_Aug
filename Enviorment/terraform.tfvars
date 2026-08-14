@@ -12,6 +12,10 @@ rg3 = {
     name     = "kamrg3"
     location = "westus"
 } 
+rg4 = {
+    name     = "kamrg4"
+    location = "westus"
+} 
 }
 
 
